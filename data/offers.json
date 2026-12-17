@@ -1,0 +1,13 @@
+{"nights": 3,
+ "scenarios": [{"name": "low (45)", "attendees": 45, "prob": 0.2}, {"name": "likely (55)", "attendees": 55, "prob": 0.6}, {"name": "full (62)", "attendees": 62, "prob": 0.2}],
+ "offers": [
+  {"hotel": "Lakeside Lodge", "room_rate": 189, "room_block": 60, "attrition_allowance": 0.10, "attrition_charge_pct": 1.0, "overflow_rate": 249,
+   "fnb_per_person_per_day": 95, "fnb_minimum": 21000, "service_charge": 0.22, "room_tax": 0.12, "fnb_tax": 0.08, "meeting_room_fee": 1500,
+   "cancellation": [{"days_before": 30, "pct": 1.0}, {"days_before": 90, "pct": 0.5}, {"days_before": 180, "pct": 0.2}]},
+  {"hotel": "Canyon Ranch Hotel", "room_rate": 215, "room_block": 55, "attrition_allowance": 0.20, "attrition_charge_pct": 0.8, "overflow_rate": 215,
+   "fnb_per_person_per_day": 90, "fnb_minimum": 12000, "service_charge": 0.20, "room_tax": 0.11, "fnb_tax": 0.08, "meeting_room_fee": 0,
+   "cancellation": [{"days_before": 45, "pct": 1.0}, {"days_before": 120, "pct": 0.3}]},
+  {"hotel": "Harbor Point Resort", "room_rate": 205, "room_block": 62, "attrition_allowance": 0.15, "attrition_charge_pct": 1.0, "overflow_rate": 260,
+   "fnb_per_person_per_day": 85, "fnb_minimum": 16000, "service_charge": 0.24, "room_tax": 0.13, "fnb_tax": 0.09, "meeting_room_fee": 800,
+   "cancellation": [{"days_before": 60, "pct": 1.0}, {"days_before": 150, "pct": 0.4}]}
+ ]}
